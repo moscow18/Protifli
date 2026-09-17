@@ -3,360 +3,898 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abdelrahman Yehia | Frontend Developer</title>
-    <meta name="description" content="Abdelrahman Yehia — Frontend Developer specializing in React, Next.js, and modern web experiences. Based in Cairo, Egypt.">
-    <link rel="stylesheet" href="stayle.css">
+    <title>Abdelrahman Yehia | Full-Stack Developer — React, Next.js, TypeScript & Node.js</title>
+    <meta name="description" content="Abdelrahman Yehia — Full-Stack Developer & Agency Owner at Dev Blue Tech. Specializing in React, Next.js, TypeScript, Node.js, and scalable web & mobile applications. Based in Cairo, Egypt.">
+    <meta name="keywords" content="Full-Stack Developer, React Developer, Next.js, TypeScript, Node.js, Supabase, PostgreSQL, Flutter, Web Developer, UI/UX, Cairo, Egypt, Abdelrahman Yehia, Dev Blue Tech">
+    <meta name="author" content="Abdelrahman Yehia">
+
+    <!-- Open Graph / LinkedIn -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Abdelrahman Yehia | Full-Stack Developer & Agency Owner">
+    <meta property="og:description" content="Full-Stack Developer & Founder of Dev Blue Tech. Building production-ready web & mobile apps with React, Next.js, TypeScript, Node.js, Supabase & Flutter.">
+    <meta property="og:url" content="https://abdelrahman-yehia.vercel.app">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Abdelrahman Yehia | Full-Stack Developer & Agency Owner">
+    <meta name="twitter:description" content="Full-Stack Developer & Founder of Dev Blue Tech. Building production-ready web & mobile apps.">
+
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@400..900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="stayle.css">
 </head>
 <body>
 
-    <!-- Loading Screen -->
-    <div id="loading-screen">
-        <div class="loading-content">
-            <i class="fa-solid fa-laptop-code fa-5x main-icon hidden"></i>
-            <h1 id="loading-text" class="hidden">MY PROFILE</h1>
-            <div class="sub-icons">
-                <i class="fa-brands fa-github fa-2x hidden"></i>
-                <i class="fa-solid fa-code fa-2x hidden"></i>
-                <i class="fa-solid fa-user fa-2x hidden"></i>
+    <!-- ==================== WELCOME SCREEN ==================== -->
+    <div id="welcome-screen">
+        <canvas id="particles-canvas"></canvas>
+        <div class="welcome-content">
+            <div class="welcome-name" id="welcome-name">ABDELRAHMAN YEHIA</div>
+            <div class="welcome-line" id="welcome-line"></div>
+            <div class="welcome-role" id="welcome-role">Full-Stack Developer</div>
+            <div class="welcome-loader" id="welcome-loader">
+                <div class="welcome-loader-bar" id="welcome-loader-bar"></div>
             </div>
-            <h2 id="designer-text" class="hidden">Designed by Abdelrahman Yehia</h2>
         </div>
     </div>
 
-    <!-- Mobile Menu Toggle -->
-    <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-
-    <!-- Header / Navigation -->
-    <header class="header-list" id="main-header">
-        <div class="div-list">
-            <ul class="ul-list" id="nav-list">
-                <li class="active">
-                    <i class="fa-regular fa-house"></i>
-                    <a href="#home">Home</a>
-                </li>
-                <li>
-                    <i class="fa-regular fa-address-card"></i>
-                    <a href="#about">About</a>
-                </li>
-                <li>
-                    <i class="fa-regular fa-folder-open"></i>
-                    <a href="#project">Projects</a>
-                </li>
-                <li>
-                    <i class="fa-solid fa-code"></i>
-                    <a href="#services">Services</a>
-                </li>
-                <li>
-                    <i class="fa-regular fa-envelope"></i>
-                    <a href="#contact">Contact</a>
-                </li>
-            </ul>
-        </div>
-    </header>
-
-    <!-- Home Section -->
-    <section class="home" id="home">
-        <p class="home-p">
-            <span class="home-s">● </span>Available for freelance work
-        </p>
-        <div class="home-container">
-            <div class="home-section">
-                <div class="info-home">
-                    <h1>Hi, I'm Abdelrahman Yehia</h1>
-                    <h3>Frontend Developer</h3>
-                    <div class="info-p">
-                       <p>I create beautiful, functional, and user-centered digital experiences. With 2+ years of experience in web development, I bring ideas to life through clean code and thoughtful design.</p>
-                    </div>
-                    <div class="info-p2">
-                        <p><i class="fa-solid fa-location-dot"></i> Based in Egypt</p>
-                        <p><i class="fa-solid fa-briefcase"></i> Available Now</p>
-                    </div>
-                    <div class="btnn">
-                        <a href="#contact" class="btn-home1"><i class="fa-solid fa-arrow-right"></i> Hire Me</a>
-                        <a href="#" class="btn-home2"><i class="fa-solid fa-download"></i> Download CV</a>
-                    </div>
-                    <div class="hhr">
-                        <hr>
-                    </div>
-                    <div class="follow">
-                        <p class="followw">Follow me:</p>
-                        <ul>
-                            <li><a href="https://github.com/moscow18" target="_blank"><i class="fa-brands fa-github"></i></a></li>
-                            <li><a href="https://www.linkedin.com/in/abdelrahman-yehia-8a253627b" target="_blank"><i class="fa-brands fa-linkedin"></i></a></li>
-                            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="home-img-wrapper">
-                <img src="WhatsApp Image 2025-11-17 at 19.11.31_a7b932e6.jpg" alt="Abdelrahman Yehia">
+    <!-- ==================== NAVIGATION ==================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-inner">
+            <a href="#home" class="nav-logo">A<span>Y</span></a>
+            <div class="nav-pill" id="nav-pill">
+                <a href="#home" class="active" data-section="home">Home</a>
+                <a href="#about" data-section="about">About</a>
+                <a href="#experience" data-section="experience">Experience</a>
+                <a href="#projects" data-section="projects">Projects</a>
+                <a href="#services" data-section="services">Services</a>
+                <a href="#contact" data-section="contact">Contact</a>
+                <div class="nav-indicator" id="nav-indicator"></div>
             </div>
         </div>
-    </section>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle navigation menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </nav>
 
-    <!-- About Section -->
-    <section class="about" id="about">
-        <p class="section-label">ABOUT ME</p>
-        <div class="title">
-            <h1>Building Meaningful</h1>
-            <h1>Digital Experiences</h1>
+    <!-- Mobile Overlay -->
+    <div class="mobile-overlay" id="mobile-overlay">
+        <ul class="mobile-nav-links">
+            <li><a href="#home" class="active" data-section="home">Home</a></li>
+            <li><a href="#about" data-section="about">About</a></li>
+            <li><a href="#experience" data-section="experience">Experience</a></li>
+            <li><a href="#projects" data-section="projects">Projects</a></li>
+            <li><a href="#services" data-section="services">Services</a></li>
+            <li><a href="#contact" data-section="contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section class="hero section" id="home">
+        <div class="hero-bg">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
         </div>
-        <div class="hrrr">
-            <hr>
-        </div>
-        <div class="about-container">
-            <div class="info-about">
-                <div class="about-info">
-                    <p>
-                        I'm a creative front-end developer passionate about building modern and responsive web experiences.
-                        My journey began with a love for design and evolved into a deep curiosity for how the web works — combining logic with creativity to bring ideas to life.
-                    </p>
-                    <p>
-                        When I'm not coding, I enjoy learning new technologies, improving my projects, and exploring better ways to make the web faster and more engaging.
-                        I believe in continuous learning, attention to detail, and the power of clean, meaningful design.
-                    </p>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge reveal-up" style="--delay:0">
+                    <span class="pulse-dot"></span>
+                    Available for Freelance &amp; Projects
                 </div>
-                <h2>What Drives Me</h2>
-                <div class="card">
-                    <div class="c1">
-                        <h3><i class="fa-solid fa-code"></i> Languages</h3>
-                        <p>HTML, CSS, JavaScript, React, Next.js, TypeScript</p>
+
+                <h1 class="hero-title reveal-up" style="--delay:100">
+                    Hi, I'm <span class="gradient-text">Abdelrahman</span>
+                    <span class="hero-lastname">Yehia</span>
+                </h1>
+
+                <h2 class="hero-role reveal-up" style="--delay:200" id="typing-text"></h2>
+
+                <p class="hero-description reveal-up" style="--delay:300">
+                    Founder of <strong style="color:var(--text-primary)">Dev Blue Tech</strong> — I architect and build production-ready
+                    web &amp; mobile applications for businesses across healthcare, restaurants, retail, and more.
+                    10+ client projects delivered with clean code and scalable architecture.
+                </p>
+
+                <div class="hero-stats reveal-up" style="--delay:400">
+                    <div class="stat">
+                        <span class="stat-number" data-target="2">0</span>+
+                        <span class="stat-label">Years Exp.</span>
                     </div>
-                    <div class="c1">
-                        <h3><i class="fa-solid fa-graduation-cap"></i> Education</h3>
-                        <p>Computer Science Student</p>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number" data-target="10">0</span>+
+                        <span class="stat-label">Projects</span>
                     </div>
-                    <div class="c1">
-                        <h3><i class="fa-solid fa-folder-open"></i> Projects</h3>
-                        <p>Built more than 5 projects</p>
-                    </div>
-                </div>
-            </div>
-            <div class="about-img-wrapper">
-                <img src="WhatsApp Image 2025-10-23 at 19.19.09_39294ae3.jpg" alt="About Abdelrahman">
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section class="project" id="project">
-        <p class="section-label">PROJECTS</p>
-        <h1>Featured Work</h1>
-        <hr>
-        <div class="info-pro">
-            <p>A showcase of my recent projects demonstrating expertise in full-stack development, modern frameworks, and creative problem-solving.</p>
-        </div>
-        <div class="projects-container">
-
-            <!-- TransitWay -->
-            <div class="project-card">
-                <img src="transitway.png" alt="TransitWay">
-                <h3>TransitWay</h3>
-                <p>A full-featured fleet management system for public transportation. Real-time bus tracking on interactive maps, driver management, ticketing system, user moderation, and admin dashboard with live analytics. Built as a graduation project.</p>
-                <div class="skills">
-                    <a href="#">HTML</a>
-                    <a href="#">CSS</a>
-                    <a href="#">JavaScript</a>
-                    <a href="#">Leaflet Maps</a>
-                    <a href="#">REST API</a>
-                </div>
-                <div class="btns">
-                    <a href="https://github.com/moscow18/new-dashboard-p5" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://new-dashboard-p5.vercel.app/dashboard.html" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                </div>
-            </div>
-
-            <!-- 3D Blog -->
-            <div class="project-card">
-                <img src="3dblog.png" alt="3D Blog">
-                <h3>3D Blog</h3>
-                <p>An immersive blog platform featuring stunning Three.js 3D visuals and animations. Interactive WebGL elements, smooth transitions, and a modern dark design that creates a unique reading experience beyond traditional blogs.</p>
-                <div class="skills">
-                    <a href="#">TypeScript</a>
-                    <a href="#">Three.js</a>
-                    <a href="#">Next.js</a>
-                    <a href="#">React</a>
-                </div>
-                <div class="btns">
-                    <a href="https://github.com/moscow18/3D-Blog" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://3-d-blog-khaki.vercel.app/" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                </div>
-            </div>
-
-            <!-- Suzuki -->
-            <div class="project-card">
-                <img src="suzuki-project.png" alt="Suzuki">
-                <h3>Suzuki</h3>
-                <p>A premium automotive landing page for Suzuki motorcycles/cars. Features a sleek dark design with vibrant accents, hero section with parallax effects, model gallery, and smooth scroll animations for an immersive showroom experience.</p>
-                <div class="skills">
-                    <a href="#">HTML</a>
-                    <a href="#">CSS</a>
-                    <a href="#">JavaScript</a>
-                </div>
-                <div class="btns">
-                    <a href="https://github.com/moscow18/suzukii" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://suzukii.vercel.app/" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                </div>
-            </div>
-
-            <!-- Atherled -->
-            <div class="project-card">
-                <img src="atherled.png" alt="Atherled">
-                <h3>Atherled</h3>
-                <p>An interactive automotive anatomy educational website. Explore 3D car components with detailed exploded-view diagrams, labeled parts, and educational content about vehicle systems — perfect for learning how cars work inside and out.</p>
-                <div class="skills">
-                    <a href="#">HTML</a>
-                    <a href="#">CSS</a>
-                    <a href="#">JavaScript</a>
-                </div>
-                <div class="btns">
-                    <a href="https://github.com/moscow18" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="#" class="btn"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                </div>
-            </div>
-
-            <!-- DevPulse -->
-            <div class="project-card">
-                <img src="devpulse.png" alt="DevPulse">
-                <h3>DevPulse</h3>
-                <p>A modern developer community platform where developers share code snippets, write posts, and engage with trending tech topics. Features a rich feed, user profiles, real-time interactions, and a sleek dark-themed UI.</p>
-                <div class="skills">
-                    <a href="#">TypeScript</a>
-                    <a href="#">Next.js</a>
-                    <a href="#">React</a>
-                    <a href="#">CSS</a>
-                </div>
-                <div class="btns">
-                    <a href="https://github.com/moscow18/dev-pulse" class="btn" target="_blank"><i class="fab fa-github"></i> GitHub</a>
-                    <a href="https://dev-pulse.vercel.app/" class="btn" target="_blank"><i class="fas fa-external-link-alt"></i> Live Demo</a>
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Services Section -->
-    <section class="services" id="services">
-        <p class="section-label">SERVICES</p>
-        <h1>Our Features & Services</h1>
-        <hr>
-        <div class="services-container">
-
-            <div class="service-card">
-                <div class="service-icon">
-                    <i class="fa-solid fa-globe"></i>
-                </div>
-                <h3>Web Development</h3>
-                <p>Building responsive, high-performance websites using modern technologies. From landing pages to complex web apps with clean, maintainable code.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">
-                    <i class="fa-solid fa-mobile-screen-button"></i>
-                </div>
-                <h3>Responsive Design</h3>
-                <p>Creating pixel-perfect designs that work seamlessly across all devices — desktops, tablets, and mobile phones with fluid layouts.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">
-                    <i class="fa-solid fa-palette"></i>
-                </div>
-                <h3>UI/UX Design</h3>
-                <p>Designing intuitive user interfaces with great attention to user experience, accessibility, and modern aesthetic principles.</p>
-            </div>
-
-            <div class="service-card">
-                <div class="service-icon">
-                    <i class="fa-solid fa-rocket"></i>
-                </div>
-                <h3>Performance Optimization</h3>
-                <p>Optimizing web applications for speed, SEO, and best practices. Ensuring lightning-fast load times and smooth interactions.</p>
-            </div>
-
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-        <p class="section-label">CONTACT</p>
-        <h1>Get in Touch with Me</h1>
-        <div class="contact-content">
-            <div class="contact-info slide-in-left">
-                <p>I'm always open to discuss exciting projects and new opportunities. Let's collaborate!</p>
-                <div class="contact-details">
-                    <div class="contact-item">
-                        <i class="fa-solid fa-envelope"></i>
-                        <span>abdoyehia3347@gmail.com</span>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-phone"></i>
-                        <span>01204165586</span>
-                    </div>
-                    <div class="contact-item">
-                        <i class="fa-solid fa-location-dot"></i>
-                        <span>EGYPT, CAIRO</span>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-label">Based in</span>
+                        <span class="stat-location">Cairo, Egypt</span>
                     </div>
                 </div>
 
-                <div class="social-links">
-                    <a href="https://github.com/moscow18" class="social-link" target="_blank">
+                <div class="hero-cta reveal-up" style="--delay:500">
+                    <a href="#contact" class="btn btn-primary" id="btn-hire">
+                        <span>Hire Me</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                    <a href="Abdelrahman_Yehia_CV-.docx" class="btn btn-ghost" id="btn-cv" download>
+                        <i class="fa-solid fa-download"></i>
+                        <span>Download CV</span>
+                    </a>
+                </div>
+
+                <div class="hero-socials reveal-up" style="--delay:600">
+                    <a href="https://github.com/moscow18" target="_blank" class="social-icon" aria-label="GitHub">
                         <i class="fa-brands fa-github"></i>
                     </a>
-                    <a href="https://www.linkedin.com/in/abdelrahman-yehia-8a253627b" class="social-link" target="_blank">
+                    <a href="https://www.linkedin.com/in/abdelrahman-yehia-8a253627b" target="_blank" class="social-icon" aria-label="LinkedIn">
                         <i class="fa-brands fa-linkedin"></i>
                     </a>
-                    <a href="https://wa.me/201204165586" class="social-link" target="_blank">
+                    <a href="https://wa.me/201204165586" target="_blank" class="social-icon" aria-label="WhatsApp">
                         <i class="fa-brands fa-whatsapp"></i>
                     </a>
                 </div>
             </div>
 
-            <div class="contact-form slide-in-right">
-                <form id="contact-form">
-                    <div class="form-group">
-                        <input type="text" placeholder="Your Name" required name="user_name" id="contact-name">
-                    </div>
-                    <div class="form-group">
-                        <input type="email" placeholder="Your Email" required name="user_email" id="contact-email">
-                    </div>
-                    <div class="form-group">
-                        <textarea name="message" placeholder="Your Message" rows="5" required id="contact-message"></textarea>
-                    </div>
-                    <button type="submit" class="btn-send" id="btn-send">Send Message</button>
-                </form>
+            <div class="hero-visual reveal-scale" style="--delay:300">
+                <div class="photo-container">
+                    <div class="photo-border"></div>
+                    <img src="1783250727621 (1).jpg" alt="Abdelrahman Yehia — Full-Stack Developer & Agency Owner" class="hero-photo">
+                </div>
+                <div class="floating-card card-react">
+                    <i class="fa-brands fa-react"></i> React
+                </div>
+                <div class="floating-card card-js">
+                    <i class="fa-brands fa-node-js"></i> Node.js
+                </div>
+                <div class="floating-card card-next">
+                    ▲ Next.js
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Footer -->
+    <!-- ==================== ABOUT SECTION ==================== -->
+    <section class="section" id="about">
+        <div class="container">
+            <div class="reveal-up" style="--delay:0">
+                <span class="section-tag">About Me</span>
+                <h2 class="section-title">Building Scalable<br>Digital Products</h2>
+                <div class="section-line"></div>
+            </div>
+
+            <div class="about-container">
+                <div class="about-content">
+                    <div class="about-bio reveal-up" style="--delay:100">
+                        <p>
+                            I'm a full-stack developer and agency owner passionate about building modern, scalable web and mobile applications.
+                            I founded <strong style="color:var(--text-primary)">Dev Blue Tech</strong>, a software agency delivering production-ready solutions
+                            for businesses across healthcare, restaurants, retail, and commercial sectors.
+                        </p>
+                        <p>
+                            With 10+ completed client projects and an ITI React certification, I specialize in architecting
+                            full-stack applications using Next.js, React, TypeScript, Node.js, Supabase, and PostgreSQL.
+                            I believe in clean code, scalable architecture, and delivering real value to every client.
+                        </p>
+                    </div>
+
+                    <div class="about-cards reveal-up" style="--delay:200">
+                        <div class="about-card">
+                            <div class="about-card-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+                            <h4>Full-Stack</h4>
+                            <p>React, Next.js, Node.js, TypeScript, Flutter</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-card-icon">
+                                <i class="fa-solid fa-graduation-cap"></i>
+                            </div>
+                            <h4>Education</h4>
+                            <p>CS Degree · El Shorouk Academy · Grade A</p>
+                        </div>
+                        <div class="about-card">
+                            <div class="about-card-icon">
+                                <i class="fa-solid fa-building"></i>
+                            </div>
+                            <h4>Agency Owner</h4>
+                            <p>Founder of Dev Blue Tech</p>
+                        </div>
+                    </div>
+
+                    <div class="tech-stack reveal-up" style="--delay:300">
+                        <h3>Tech Stack</h3>
+                        <div class="tech-grid">
+                            <div class="tech-item">
+                                <i class="fa-brands fa-react"></i>
+                                <span>React</span>
+                            </div>
+                            <div class="tech-item">
+                                <span class="tech-icon-text">▲</span>
+                                <span>Next.js</span>
+                            </div>
+                            <div class="tech-item">
+                                <span class="tech-icon-text">TS</span>
+                                <span>TypeScript</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-brands fa-node-js"></i>
+                                <span>Node.js</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-brands fa-js"></i>
+                                <span>JavaScript</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-solid fa-database"></i>
+                                <span>PostgreSQL</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-solid fa-bolt"></i>
+                                <span>Supabase</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-solid fa-mobile-screen"></i>
+                                <span>Flutter</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-brands fa-git-alt"></i>
+                                <span>Git</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-brands fa-docker"></i>
+                                <span>Docker</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-brands fa-html5"></i>
+                                <span>HTML5</span>
+                            </div>
+                            <div class="tech-item">
+                                <i class="fa-brands fa-css3-alt"></i>
+                                <span>CSS3</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-visual reveal-right" style="--delay:200">
+                    <div class="about-photo-wrapper">
+                        <img src="WhatsApp Image 2025-11-17 at 19.11.31_a7b932e6.jpg" alt="Abdelrahman Yehia" class="about-photo">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EXPERIENCE SECTION ==================== -->
+    <section class="section" id="experience">
+        <div class="container">
+            <div class="reveal-up" style="--delay:0; text-align:center;">
+                <span class="section-tag" style="padding-left:0;">Experience</span>
+                <h2 class="section-title">Professional Journey</h2>
+                <div class="section-line" style="margin-left:auto; margin-right:auto;"></div>
+            </div>
+
+            <div class="timeline">
+                <!-- Dev Blue Tech -->
+                <div class="timeline-item reveal-up" style="--delay:100">
+                    <div class="timeline-dot current"></div>
+                    <div class="timeline-card">
+                        <span class="timeline-badge">Current</span>
+                        <div class="timeline-header">
+                            <h3>Owner &amp; Full-Stack Developer</h3>
+                            <span class="timeline-company">Dev Blue Tech</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fa-regular fa-calendar"></i> Jun 2026 — Present</span>
+                            <span><i class="fa-solid fa-location-dot"></i> Cairo, Egypt · On-site</span>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Founded and lead a software agency delivering production-ready web and mobile applications for businesses across healthcare, restaurants, retail, and commercial sectors.</li>
+                            <li>Architect and develop full-stack applications using Next.js, React, TypeScript, Node.js, Supabase, PostgreSQL, Flutter, and n8n.</li>
+                            <li>Collaborate directly with clients to gather requirements, design scalable solutions, manage project timelines, and oversee deployment.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Flutter</span>
+                            <span class="tech-tag">n8n</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Khamsat Freelance -->
+                <div class="timeline-item reveal-up" style="--delay:200">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Freelance Full-Stack Developer</h3>
+                            <span class="timeline-company">Khamsat.com (خمسات)</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fa-regular fa-calendar"></i> Jan 2025 — Present</span>
+                            <span><i class="fa-solid fa-location-dot"></i> Remote</span>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Delivered 10+ client projects using Next.js, React, JavaScript, TypeScript, and Node.js.</li>
+                            <li>Integrated Supabase and Firebase for authentication, databases, and real-time features.</li>
+                            <li>Built dashboards, admin panels, business websites, and custom web applications tailored to client requirements.</li>
+                            <li>Maintained excellent client satisfaction through quality delivery and communication.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mostaqel -->
+                <div class="timeline-item reveal-up" style="--delay:300">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Frontend Developer</h3>
+                            <span class="timeline-company">Mostaqel (مستقل)</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fa-regular fa-calendar"></i> Feb 2024 — Present</span>
+                            <span><i class="fa-solid fa-location-dot"></i> Remote</span>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Developed dynamic reporting modules using React.js, TypeScript, and Tailwind CSS.</li>
+                            <li>Integrated RESTful APIs and implemented filtering, report generation, Excel export, and chart visualization features.</li>
+                            <li>Delivered high-performance solutions within tight client deadlines.</li>
+                        </ul>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">REST APIs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- EETC -->
+                <div class="timeline-item reveal-up" style="--delay:400">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Customer Service Agent</h3>
+                            <span class="timeline-company">Egyptian Electricity Transmission (EETC)</span>
+                        </div>
+                        <div class="timeline-meta">
+                            <span><i class="fa-regular fa-calendar"></i> Apr 2024 — Oct 2024</span>
+                            <span><i class="fa-solid fa-location-dot"></i> Cairo, Egypt · Hybrid</span>
+                        </div>
+                        <ul class="timeline-list">
+                            <li>Assisted customers by resolving service inquiries and providing technical and operational support.</li>
+                            <li>Maintained accurate records while handling a high volume of customer interactions.</li>
+                            <li>Worked collaboratively with cross-functional teams to ensure timely issue resolution.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Education & Certifications -->
+            <div class="edu-cert-wrapper">
+                <div class="edu-cert-grid">
+                    <!-- Education -->
+                    <div class="edu-card reveal-up" style="--delay:100">
+                        <div class="edu-card-icon">
+                            <i class="fa-solid fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-card-content">
+                            <span class="edu-card-tag">Education</span>
+                            <h3>Bachelor of Information Systems</h3>
+                            <span class="edu-card-school">Sherouk Academy, Cairo</span>
+                            <span class="edu-card-date">2022 — 2026 · GPA: <strong>3.8</strong></span>
+                            <p>Faculty of Computers and Artificial Intelligence · Major: Information Systems · Minor: Computer Science · <strong>Graduation Project: TransitWay (Smart Bus Tracking) — Grade A+</strong></p>
+                        </div>
+                    </div>
+
+                    <!-- ITI Cert -->
+                    <div class="edu-card reveal-up" style="--delay:200">
+                        <div class="edu-card-icon cert">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div class="edu-card-content">
+                            <span class="edu-card-tag">Certification</span>
+                            <h3>Web Development using React</h3>
+                            <span class="edu-card-school">Information Technology Institute (ITI)</span>
+                            <span class="edu-card-date">Jul 2026 — Aug 2026 · 144 Hours</span>
+                            <p>Client-Side Tech, ECMAScript (ES6+), HTML5/CSS3, Bootstrap, React JS, Generative AI & AI Agents · <strong>Graduation Project: Streamly</strong></p>
+                        </div>
+                    </div>
+
+                    <!-- EraaSoft Cert -->
+                    <div class="edu-card reveal-up" style="--delay:300">
+                        <div class="edu-card-icon cert">
+                            <i class="fa-solid fa-certificate"></i>
+                        </div>
+                        <div class="edu-card-content">
+                            <span class="edu-card-tag">Certification</span>
+                            <h3>Front-End Web Development Diploma</h3>
+                            <span class="edu-card-school">EraaSoft Academy</span>
+                            <span class="edu-card-date">Completed Jul 2026</span>
+                            <p>Modern React, Next.js, TypeScript, RESTful APIs, State Management, Responsive Design, Web Accessibility, Git & GitHub</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PROJECTS SECTION ==================== -->
+    <section class="section" id="projects">
+        <div class="container">
+            <div class="reveal-up" style="--delay:0; text-align:center;">
+                <span class="section-tag" style="padding-left:0;">Projects</span>
+                <h2 class="section-title">Featured Work</h2>
+                <div class="section-line" style="margin-left:auto; margin-right:auto;"></div>
+                <p class="section-description" style="margin:0 auto 0;">
+                    A showcase of my recent projects demonstrating expertise in full-stack development, modern frameworks, and creative problem-solving.
+                </p>
+            </div>
+
+            <!-- Project Filters -->
+            <div class="project-filters reveal-up" style="--delay:50">
+                <button class="filter-btn active" data-filter="all">All Projects <span class="filter-count">10</span></button>
+                <button class="filter-btn" data-filter="grad">Graduation &amp; Featured <span class="filter-count">2</span></button>
+                <button class="filter-btn" data-filter="fullstack">Full-Stack &amp; Systems <span class="filter-count">3</span></button>
+                <button class="filter-btn" data-filter="frontend">Frontend &amp; 3D Web <span class="filter-count">5</span></button>
+            </div>
+
+            <div class="projects-grid">
+                <!-- 1. Streamly (ITI Graduation Project) -->
+                <div class="project-card reveal-up" data-category="grad" style="--delay:100">
+                    <div class="project-card-img">
+                        <span class="project-badge grad"><i class="fa-solid fa-award"></i> ITI Graduation Project</span>
+                        <img src="streamly.jpg" alt="Streamly — ITI Graduation Project Video Streaming App">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Streamly — Video Streaming App</h3>
+                        <p>Modern video streaming platform inspired by Netflix, engineered as my ITI React Development graduation project. Features movie &amp; show browsing, category filtering, trailer modal previews, responsive grid layout, and seamless UI/UX.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">Context API</span>
+                            <span class="tech-tag">Modern ES6+</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://gradution-project-iti-streamly.vercel.app/" class="project-link project-link-demo" target="_blank">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. TransitWay (Bachelor Graduation Project, Grade A+) -->
+                <div class="project-card reveal-up" data-category="grad" style="--delay:150">
+                    <div class="project-card-img">
+                        <span class="project-badge grad"><i class="fa-solid fa-graduation-cap"></i> Graduation Project (Grade A+)</span>
+                        <img src="transitway.png" alt="TransitWay — Fleet Management System">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>TransitWay — Smart Fleet &amp; Bus Tracking</h3>
+                        <p>A full-featured smart fleet management and transit tracking system awarded Grade A+. Real-time bus tracking on interactive Leaflet maps, route scheduling, driver management, ticketing, and comprehensive admin dashboard.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Leaflet Maps</span>
+                            <span class="tech-tag">REST API</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18/graduation-project-transitway" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://new-dashboard-p5.vercel.app/dashboard.html" class="project-link project-link-demo" target="_blank">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. Football Academy Management System -->
+                <div class="project-card reveal-up" data-category="fullstack" style="--delay:200">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-shield-halved"></i> Client / Full-Stack</span>
+                        <img src="football-academy.jpg" alt="Football Academy Management System">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Football Academy Management System</h3>
+                        <p>End-to-end sports academy management platform serving 600+ active players. Built-in player profiling, attendance tracking, fitness metrics, schedule planner, team formations, and subscription billing.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">Supabase</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="#contact" class="project-link project-link-demo">
+                                <i class="fa-solid fa-briefcase"></i> Client Platform
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 4. Multi-Branch Medical Clinic System -->
+                <div class="project-card reveal-up" data-category="fullstack" style="--delay:250">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-hospital"></i> Healthcare Enterprise</span>
+                        <img src="clinic-management.jpg" alt="Multi-Branch Medical Clinic System">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Multi-Branch Clinic Management</h3>
+                        <p>Scalable multi-branch healthcare management platform. Centralized electronic health records (EHR), multi-doctor scheduling calendar, diagnostic reports, and automated invoicing with multi-role access control.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="#contact" class="project-link project-link-demo">
+                                <i class="fa-solid fa-envelope"></i> Request Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 5. Restaurant Management & POS Platform -->
+                <div class="project-card reveal-up" data-category="fullstack" style="--delay:300">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-utensils"></i> FoodTech Dashboard</span>
+                        <img src="restaurant-management.jpg" alt="Restaurant Management Platform">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Restaurant Operations &amp; POS Platform</h3>
+                        <p>Real-time restaurant operations system featuring interactive table floor plans, live kitchen order ticketing display, dynamic menu management, and revenue analytics with exportable sales metrics.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Firebase</span>
+                            <span class="tech-tag">Chart.js</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="#contact" class="project-link project-link-demo">
+                                <i class="fa-solid fa-laptop-code"></i> Live Preview
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 6. DevPulse -->
+                <div class="project-card reveal-up" data-category="frontend" style="--delay:350">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-code"></i> Developer Community</span>
+                        <img src="devpulse.png" alt="DevPulse — Developer Community Platform">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>DevPulse — Developer Dashboard &amp; Feed</h3>
+                        <p>Developer analytics and community dashboard aggregating GitHub activity, pull request statistics, and code metrics in real time with interactive charts, filtering, and export tools.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">React.js</span>
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">REST APIs</span>
+                            <span class="tech-tag">Chart.js</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18/DevPulse" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://dev-pulse.vercel.app/" class="project-link project-link-demo" target="_blank">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 7. 3D Blog -->
+                <div class="project-card reveal-up" data-category="frontend" style="--delay:400">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-cube"></i> 3D WebGL</span>
+                        <img src="3dblog.png" alt="3D Blog — Immersive Blog Platform">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>3D Blog — Interactive Three.js Web</h3>
+                        <p>An immersive blog platform featuring stunning Three.js 3D visuals and animations. Interactive WebGL elements, smooth transitions, and a modern dark design for a unique reading experience.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">TypeScript</span>
+                            <span class="tech-tag">Three.js</span>
+                            <span class="tech-tag">Next.js</span>
+                            <span class="tech-tag">React</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18/3D-Blog" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://3-d-blog-khaki.vercel.app/" class="project-link project-link-demo" target="_blank">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 8. ExploreEase -->
+                <div class="project-card reveal-up" data-category="frontend" style="--delay:450">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-plane"></i> Travel Platform</span>
+                        <img src="explore-ease.jpg" alt="ExploreEase — Travel Landing Page">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>ExploreEase — Luxury Travel &amp; Booking</h3>
+                        <p>Responsive travel discovery platform with destination highlights, flight &amp; hotel booking filters, tour package comparisons, and high-conversion image showcases.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">Bootstrap</span>
+                            <span class="tech-tag">Tailwind CSS</span>
+                            <span class="tech-tag">JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18/travelDev" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://github.com/moscow18/travelDev" class="project-link project-link-demo" target="_blank">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Source Code
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 9. Suzuki -->
+                <div class="project-card reveal-up" data-category="frontend" style="--delay:500">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-car"></i> Automotive UI</span>
+                        <img src="suzuki-project.png" alt="Suzuki — Automotive Landing Page">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Suzuki — Automotive Experience Platform</h3>
+                        <p>A premium automotive landing page for Suzuki. Features a sleek dark design with vibrant accents, hero section with parallax effects, model gallery, and smooth scroll animations.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript (ES6+)</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18/suzukii" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                            <a href="https://suzukii.vercel.app/" class="project-link project-link-demo" target="_blank">
+                                <i class="fa-solid fa-arrow-up-right-from-square"></i> Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 10. Atherled -->
+                <div class="project-card reveal-up" data-category="frontend" style="--delay:550">
+                    <div class="project-card-img">
+                        <span class="project-badge"><i class="fa-solid fa-gear"></i> Interactive Anatomy</span>
+                        <img src="atherled.png" alt="Atherled — Interactive Car Anatomy">
+                    </div>
+                    <div class="project-card-body">
+                        <h3>Atherled — Interactive Vehicle Anatomy</h3>
+                        <p>An interactive automotive anatomy educational website. Explore car components with detailed exploded-view diagrams, labeled parts, and educational content about vehicle systems.</p>
+                        <div class="tech-tags">
+                            <span class="tech-tag">HTML5</span>
+                            <span class="tech-tag">CSS3</span>
+                            <span class="tech-tag">JavaScript</span>
+                            <span class="tech-tag">SVG</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/moscow18" class="project-link project-link-github" target="_blank">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== SERVICES SECTION ==================== -->
+    <section class="section" id="services">
+        <div class="container">
+            <div class="reveal-up" style="--delay:0; text-align:center;">
+                <span class="section-tag" style="padding-left:0;">Services</span>
+                <h2 class="section-title">What I Can Do For You</h2>
+                <div class="section-line" style="margin-left:auto; margin-right:auto;"></div>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card reveal-up" style="--delay:100">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-globe"></i>
+                    </div>
+                    <h3>Full-Stack Development</h3>
+                    <p>End-to-end web and mobile application development using React, Next.js, Node.js, and modern databases like Supabase and PostgreSQL.</p>
+                </div>
+
+                <div class="service-card reveal-up" style="--delay:200">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3>Mobile App Development</h3>
+                    <p>Cross-platform mobile applications using Flutter — delivering native performance with beautiful, responsive UI on both iOS and Android.</p>
+                </div>
+
+                <div class="service-card reveal-up" style="--delay:300">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-palette"></i>
+                    </div>
+                    <h3>UI/UX Design</h3>
+                    <p>Designing intuitive user interfaces with great attention to user experience, accessibility, and modern aesthetic principles.</p>
+                </div>
+
+                <div class="service-card reveal-up" style="--delay:400">
+                    <div class="service-icon">
+                        <i class="fa-solid fa-rocket"></i>
+                    </div>
+                    <h3>Performance &amp; SEO</h3>
+                    <p>Optimizing web applications for speed, search engine ranking, and best practices. Ensuring lightning-fast load times and smooth interactions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section class="section" id="contact">
+        <div class="container">
+            <div class="reveal-up" style="--delay:0; text-align:center;">
+                <span class="section-tag" style="padding-left:0;">Contact</span>
+                <h2 class="section-title">Let's Work Together</h2>
+                <div class="section-line" style="margin-left:auto; margin-right:auto;"></div>
+            </div>
+
+            <div class="contact-container">
+                <div class="contact-info reveal-left" style="--delay:100">
+                    <p>I'm always open to discussing exciting projects and new opportunities. Whether you need a full-stack web application, a mobile app, or want to bring your idea to life — let's talk!</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <h4>Email</h4>
+                                <span>abdoyehia3347@gmail.com</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fa-solid fa-phone"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <h4>Phone</h4>
+                                <span>+20 120 416 5586</span>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-item-icon">
+                                <i class="fa-solid fa-location-dot"></i>
+                            </div>
+                            <div class="contact-item-text">
+                                <h4>Location</h4>
+                                <span>Cairo, Egypt</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-socials">
+                        <a href="https://github.com/moscow18" class="contact-social-link" target="_blank" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/abdelrahman-yehia-8a253627b" class="contact-social-link" target="_blank" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                        <a href="https://wa.me/201204165586" class="contact-social-link" target="_blank" aria-label="WhatsApp">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper reveal-right" style="--delay:200">
+                    <form id="contact-form">
+                        <div class="form-field">
+                            <input type="text" id="contact-name" name="user_name" placeholder=" " required>
+                            <label for="contact-name">Your Name</label>
+                        </div>
+                        <div class="form-field">
+                            <input type="email" id="contact-email" name="user_email" placeholder=" " required>
+                            <label for="contact-email">Your Email</label>
+                        </div>
+                        <div class="form-field">
+                            <textarea id="contact-message" name="message" rows="5" placeholder=" " required></textarea>
+                            <label for="contact-message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn-submit" id="btn-send">
+                            <i class="fa-solid fa-paper-plane"></i>&nbsp;&nbsp;Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
     <footer class="footer">
         <div class="footer-container">
-            <h2 class="footer-logo">Abdelrahman Yehia</h2>
-            <ul class="footer-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#project">Projects</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-            <div class="footer-social">
-                <a href="https://github.com/moscow18" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-                <a href="https://www.linkedin.com/in/abdelrahman-yehia-8a253627b" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-                <a href="https://wa.me/201204165586" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+            <h2 class="footer-logo">Abdelrahman <span>Yehia</span></h2>
+
+            <nav class="footer-nav" aria-label="Footer navigation">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#experience">Experience</a>
+                <a href="#projects">Projects</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </nav>
+
+            <div class="footer-socials">
+                <a href="https://github.com/moscow18" target="_blank" aria-label="GitHub">
+                    <i class="fa-brands fa-github"></i>
+                </a>
+                <a href="https://www.linkedin.com/in/abdelrahman-yehia-8a253627b" target="_blank" aria-label="LinkedIn">
+                    <i class="fa-brands fa-linkedin"></i>
+                </a>
+                <a href="https://wa.me/201204165586" target="_blank" aria-label="WhatsApp">
+                    <i class="fa-brands fa-whatsapp"></i>
+                </a>
             </div>
-            <p class="footer-copy">&copy; 2026 Abdelrahman Yehia. All Rights Reserved.</p>
+
+            <div class="footer-divider"></div>
+
+            <p class="footer-copy">
+                &copy; 2026 Abdelrahman Yehia · Dev Blue Tech. Crafted with <span class="heart">&hearts;</span> in Cairo, Egypt.
+            </p>
         </div>
     </footer>
 
+    <!-- Back to Top -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <i class="fa-solid fa-chevron-up"></i>
+    </button>
+
+    <!-- GSAP -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+
+    <!-- Main Script -->
     <script src="main.js"></script>
 </body>
 </html>
