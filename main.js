@@ -58,10 +58,13 @@
 
   /* ---- pointer parallax on the portrait ---- */
   const portrait = document.querySelector('.portrait');
+  const statement = document.querySelector('.statement');
   addEventListener('pointermove', (e) => {
     if (!wide.matches || reduce) return;
     const dx = (e.clientX / innerWidth - 0.5), dy = (e.clientY / innerHeight - 0.5);
-    portrait.style.transform = `translate(${dx * 10}px, ${dy * 8}px) scale(calc(1 + var(--phase) * .06))`;
+    portrait.style.transform = `translate(${(dx * 32).toFixed(2)}px, ${(dy * 24).toFixed(2)}px) rotate(${(dx * 1.2).toFixed(2)}deg) scale(calc(1 + var(--phase) * .06))`;
+    stage.style.setProperty('--sx', (dx * -10).toFixed(2) + 'px');
+    stage.style.setProperty('--sy', (dy * -8).toFixed(2) + 'px');
   }, { passive: true });
 
   addEventListener('scroll', onScroll, { passive: true });
