@@ -96,6 +96,8 @@ body{
 .shot:hover img{transform:scale(1.03)}
 .shot-label{position:absolute!important;z-index:2;left:12px;top:12px;background:var(--paper);color:var(--red);padding:3px 7px;border-radius:2px;font-size:.68rem;letter-spacing:.06em}
 .pending{color:var(--red);opacity:.75;border-bottom:1px dashed rgba(148,29,51,.45);align-self:flex-start;padding-bottom:1px}
+.fact{color:#3a342c;align-self:flex-start}
+.fact b{color:var(--red);font-weight:500}
 .tag{color:var(--red);margin:6px 0 0}
 .card h3{margin:0;font-family:"Space Grotesk",sans-serif;font-size:1.22rem;font-weight:700;letter-spacing:-.015em}
 .card p{margin:0;font-size:.94rem;line-height:1.55;color:#3a342c}
