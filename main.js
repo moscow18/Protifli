@@ -81,6 +81,7 @@
       if (k < 1) requestAnimationFrame(tick); else { stage.style.setProperty('--name', 1); update(); }
     };
     requestAnimationFrame(tick);
+    setTimeout(() => { if (parseFloat(stage.style.getPropertyValue('--name') || '1') < 1) { stage.style.setProperty('--name', 1); update(); } }, 1500);
   } else { if (!STILL) stage.style.setProperty('--name', 1); update(); draw(); }
 
   /* ---- deep link for stills: ?phase=0.45 ---- */
